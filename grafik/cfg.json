@@ -1,0 +1,44 @@
+{
+ "name": "Hermes",
+ "ticker": "HERMES",
+ "tagline": "Plug in your agent. Read the trenches.",
+ "h1_a": "Plug in your agent.",
+ "h1_b": "Read the trenches.",
+ "sub": "An MCP server that lets Claude, ChatGPT or any AI agent read Montra live.",
+ "banner_sub": "Any AI agent, reading Montra live.",
+ "theme": "arctic",
+ "type": "inter",
+ "look": "window",
+ "pfp": "dark",
+ "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4.5v15M18 4.5v15M6 15.2 18 8.8\"/><circle cx=\"18\" cy=\"8.8\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+ "kv": [
+  [
+   "tool",
+   "montra_coin"
+  ],
+  [
+   "token",
+   "$CORPUS"
+  ],
+  [
+   "market cap",
+   "$518.0K"
+  ],
+  [
+   "holders",
+   "2,171"
+  ],
+  [
+   "24h",
+   "+228.5%"
+  ],
+  [
+   "fee",
+   "3% · creator"
+  ],
+  [
+   "dev launches",
+   "1"
+  ]
+ ]
+}
