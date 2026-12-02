@@ -3,7 +3,7 @@
 Kategori: verktyg för agenter (MCP-server)
 Tagline: Plug in your agent. Read the trenches.
 Plattform: Montra (Elysium)
-CA: (vid launch)   Domän: (väljs i X-kitet)   X: (väljs i X-kitet)
+CA: (vid launch)   Domän: hermes-three-red.vercel.app (tills egen domän är vald)   X: (väljs i X-kitet)
 Stil: montrakit · console · petrol · inter · window   Grafik: grafikkit C (petrol · geist · glossy pfp · aurora-banner · wordmark-launch)
 Montra: tier 2 % · creator · anti-snipe 30 s
 

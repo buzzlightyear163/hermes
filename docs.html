@@ -512,7 +512,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   feedSize: 10,
   addr: "",               // what the address chip copies; empty = this site + addrPath
   addrPath: "/api/mcp",
-  addrFallback: "hermesmcp.xyz/api/mcp", // shown when the page is opened as a file
+  addrFallback: "hermes-three-red.vercel.app/api/mcp", // shown when the page is opened as a file
   demoCa: "0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215", // Corpus, the biggest coin on Montra
   fees: { tier: 2, route: "creator", rows: [["Runs the MCP server and data", 60], ["Buys back $TICKER", 40]] }
 };</script>
@@ -748,7 +748,7 @@ const Mon = (() => {
 })();
 </script>
 <script>Mon.start(S => Mon.page(S));
-(() => { const a = Mon.C.addr || (/^https?:/.test(location.protocol) ? location.origin + "/api/mcp" : "https://hermesmcp.xyz/api/mcp");
+(() => { const a = Mon.C.addr || (/^https?:/.test(location.protocol) ? location.origin + "/api/mcp" : "https://hermes-three-red.vercel.app/api/mcp");
   document.querySelectorAll("[data-addr]").forEach(e => e.textContent = a);
   document.querySelectorAll("#how code").forEach(e => e.innerHTML = e.innerHTML.split("&lt;address&gt;").join(a));
   document.querySelectorAll("[data-copy-addr]").forEach(b => b.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(a); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1400); })); })();
