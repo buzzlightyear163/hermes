@@ -1,44 +1,35 @@
 {
  "name": "Hermes",
  "ticker": "HERMES",
- "tagline": "Plug in your agent. Read the trenches.",
- "h1_a": "Plug in your agent.",
- "h1_b": "Read the trenches.",
- "sub": "An MCP server that lets Claude, ChatGPT or any AI agent read Montra live.",
- "banner_sub": "Any AI agent, reading Montra live.",
- "theme": "arctic",
- "type": "inter",
- "look": "window",
- "pfp": "dark",
- "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4.5v15M18 4.5v15M6 15.2 18 8.8\"/><circle cx=\"18\" cy=\"8.8\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
- "kv": [
-  [
-   "tool",
-   "montra_coin"
+ "handle": "hermesmcp",
+ "bio": "An MCP server for Montra. Add one address to Claude, ChatGPT or Cursor and your AI reads Montra live: trending coins, holders, fees and every dev's past launches.",
+ "palette": "petrol",
+ "font": "geist",
+ "seed": 0,
+ "mark": "<g fill='currentColor'><path d='M12 22 H88 L77 37 H12 Z'/><path d='M12 44 H72 L61 59 H12 Z'/><path d='M12 66 H56 L45 81 H12 Z'/></g>",
+ "pfp": {
+  "style": "glossy",
+  "scale": 0.58
+ },
+ "banner": {
+  "bg": "aurora",
+  "text": "headline",
+  "h1": [
+   "Plug in your agent.",
+   "Read the trenches."
   ],
-  [
-   "token",
-   "$CORPUS"
-  ],
-  [
-   "market cap",
-   "$518.0K"
-  ],
-  [
-   "holders",
-   "2,171"
-  ],
-  [
-   "24h",
-   "+228.5%"
-  ],
-  [
-   "fee",
-   "3% · creator"
-  ],
-  [
-   "dev launches",
-   "1"
-  ]
- ]
+  "accent": "trenches.",
+  "x": 440,
+  "size": 76,
+  "veil": true,
+  "angle": 24,
+  "off": 0.06,
+  "wid": 0.2
+ },
+ "launch": {
+  "layout": "wordmark",
+  "bg": "aurora",
+  "status": "Live on Montra · $HERMES",
+  "word2": "MCP"
+ }
 }

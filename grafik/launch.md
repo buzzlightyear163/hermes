@@ -6,7 +6,7 @@ Liam launchar själv på montramarkets.xyz/launch. Allt nedan låses vid launch,
 |---|---|
 | Namn (max 48) | Hermes |
 | Symbol (max 16) | HERMES |
-| Bild (max 2 MB) | grafik/out/pfp.png |
+| Bild (max 2 MB) | grafik/out/pfp.jpg (1000×1000, under 2 MB) |
 | Sajt | domänen (eller Vercel-adressen tills domänen är klar) |
 | X | X-handlen för Hermes |
 
