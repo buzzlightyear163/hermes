@@ -16,11 +16,12 @@ const INSTRUCTIONS = [
 ].join(" ");
 
 /* ---------- helpers ---------- */
-async function get(url, opt = {}, ms = 9000) {
+async function get(url, opt = {}, ms = 9000, retry = 1) {
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), ms);
   try {
     const r = await fetch(url, Object.assign({ headers: { accept: "application/json", "user-agent": "hermes-mcp/1.0" } }, opt, { signal: ctl.signal }));
     if (r.status === 404) { const e = new Error("Not found on Montra"); e.notFound = true; throw e; }
+    if (r.status >= 500 && retry > 0) { clearTimeout(tm); await new Promise(res => setTimeout(res, 400)); return get(url, opt, ms, retry - 1); }
     if (!r.ok) throw new Error(`Upstream answered ${r.status}`);
     return await r.json();
   } catch (e) {
